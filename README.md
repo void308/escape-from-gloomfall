@@ -4,7 +4,7 @@ A self-contained, retro-style open-world adventure built with HTML5 Canvas and p
 
 ## Play
 
-Open [`index.html`](index.html) in a browser, or visit the GitHub Pages site:
+Open [`index.html`](index.html) in a browser. Once GitHub Pages is enabled, play online at:
 
 https://void308.github.io/escape-from-gloomfall/
 
